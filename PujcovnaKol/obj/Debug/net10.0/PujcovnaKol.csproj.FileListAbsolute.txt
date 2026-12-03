@@ -1,0 +1,5 @@
+C:\Users\24305\Documents\OOP\PujcovnaKol\PujcovnaKol\obj\Debug\net10.0\PujcovnaKol.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\24305\Documents\OOP\PujcovnaKol\PujcovnaKol\obj\Debug\net10.0\PujcovnaKol.AssemblyInfoInputs.cache
+C:\Users\24305\Documents\OOP\PujcovnaKol\PujcovnaKol\obj\Debug\net10.0\PujcovnaKol.AssemblyInfo.cs
+C:\Users\24305\Documents\OOP\PujcovnaKol\PujcovnaKol\obj\Debug\net10.0\PujcovnaKol.csproj.CoreCompileInputs.cache
+C:\Users\24305\Documents\OOP\PujcovnaKol\PujcovnaKol\obj\Debug\net10.0\PujcovnaKol.sourcelink.json

@@ -14,7 +14,7 @@ namespace PujcovnaKol
             NabitiBaterie = nabitiBaterie;
         }
 
-        public bool Vypujcit()
+        public override bool Vypujcit()
         {
             if (NabitiBaterie < 20)
             {
@@ -24,7 +24,7 @@ namespace PujcovnaKol
             return base.Vypujcit();
         }
 
-        public decimal spocitejCenu(int pocetHodin)
+        public override decimal SpocitejCenu(int pocetHodin)
         {
             decimal zakladniCena = base.SpocitejCenu(pocetHodin);
             if (zakladniCena == 0)
