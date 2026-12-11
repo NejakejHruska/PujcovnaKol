@@ -1,6 +1,6 @@
 namespace PujcovnaKol
 {
-    public class ElektroKolo : DopravniProstredek
+    public class ElektroKolo : JizdniKolo
     {
         public int NabitiBaterie { get; private set; }
 
